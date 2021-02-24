@@ -13,7 +13,7 @@ This endpoint fetches all currently displayed information.
 ```https://<my-website>/wp-json/amu-ecran-connectee/v1/information?limit=10&offset=5``` - Fetches information n°6 to n°16 (max)
 
 ## Response
-The response is the information array formatted in JSON, or nothing and an HTTP response code != 200 if an error occurred.
+The response is the information array formatted in JSON, or en error message and an HTTP response code != 200 if an error occurred.
 
 ### Example
 ```JSON
