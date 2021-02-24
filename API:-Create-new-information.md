@@ -19,4 +19,4 @@ This endpoint adds a new textual information to the TV.
 ```
 
 ## Response
-The response is empty, or nothing and an HTTP response code != 200 if an error occurred.
+The response is the ID of the created information, or nothing and an HTTP response code != 200 if an error occurred.
