@@ -1,4 +1,4 @@
-This endpoint fetches the document with the ID specified in the route.
+This endpoint fetches all currently displayed information.
 
 ## Request
 - API Version: 1
