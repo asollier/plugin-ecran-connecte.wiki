@@ -8,4 +8,4 @@ This endpoint deletes an information.
    - ``:id``: \<number\>, ID of the information to delete
 
 ## Response
-The response is empty, or an error message and an HTTP response code != 200 if an error occurred.
+The response is empty on success, or an error message and an HTTP response code != 200 if an error occurred.
