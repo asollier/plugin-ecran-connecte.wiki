@@ -21,4 +21,4 @@ If a parameter is not passed, it won't be updated.
 ```
 
 ## Response
-The response is empty, or an error message and an HTTP response code != 200 if an error occurred.
+The response is empty on success, or an error message and an HTTP response code != 200 if an error occurred.
