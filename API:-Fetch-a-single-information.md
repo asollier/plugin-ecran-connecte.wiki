@@ -12,3 +12,17 @@ This endpoint fetches a single information.
 
 ## Response
 The response is the information data as JSON, or an error message and an HTTP response code != 200 if an error occurred.
+
+### Example
+```JSON
+{
+  "id": "2",
+  "title": "Info test",
+  "author": {},
+  "creationDate": "2021-02-11",
+  "expirationDate": "2021-02-27",
+  "content": "Ceci est un test",
+  "type": "text",
+  "adminId": null
+}
+```
